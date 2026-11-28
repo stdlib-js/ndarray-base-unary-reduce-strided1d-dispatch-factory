@@ -133,10 +133,7 @@ var xbuf = [ -1.0, 2.0, -3.0 ];
 var x = new ndarray( 'generic', xbuf, [ xbuf.length ], [ 1 ], 0, 'row-major' );
 
 var y = unary( x );
-// returns <ndarray>
-
-var v = y.get();
-// returns 2.0
+// returns <ndarray>[ 2.0 ]
 ```
 
 The function has the following parameters:
@@ -214,10 +211,7 @@ var ybuf = [ 0.0 ];
 var y = new ndarray( 'generic', ybuf, [], [ 0 ], 0, 'row-major' );
 
 var out = unary.assign( x, y );
-// returns <ndarray>
-
-var v = out.get();
-// returns 2.0
+// returns <ndarray>[ 2.0 ]
 
 var bool = ( out === y );
 // returns true
@@ -355,6 +349,11 @@ For more information on the project, filing bug reports and feature requests, an
 
 ---
 
+## License
+
+See [LICENSE][stdlib-license].
+
+
 ## Copyright
 
 Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
@@ -400,6 +399,8 @@ Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
 [esm-url]: https://github.com/stdlib-js/ndarray-base-unary-reduce-strided1d-dispatch-factory/tree/esm
 [esm-readme]: https://github.com/stdlib-js/ndarray-base-unary-reduce-strided1d-dispatch-factory/blob/esm/README.md
 [branches-url]: https://github.com/stdlib-js/ndarray-base-unary-reduce-strided1d-dispatch-factory/blob/main/branches.md
+
+[stdlib-license]: https://raw.githubusercontent.com/stdlib-js/ndarray-base-unary-reduce-strided1d-dispatch-factory/main/LICENSE
 
 [@stdlib/ndarray/output-dtype-policies]: https://github.com/stdlib-js/ndarray-output-dtype-policies
 
